@@ -1,0 +1,15 @@
+package com.example.data.model
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "playlists")
+data class Playlist(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    val name: String,
+    val url: String?,
+    val type: String, // "M3U", "XTREAM", "JSON"
+    val count: Int = 0,
+    val isLocal: Boolean = false,
+    val timestamp: Long = System.currentTimeMillis()
+)

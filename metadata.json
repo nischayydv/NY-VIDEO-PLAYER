@@ -1,0 +1,6 @@
+{
+  "name": "NY BOTS",
+  "description": "Premium OTT Style Network Stream Player for M3U, Xtream, the latest IPTV feeds and offline videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
